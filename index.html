@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visão 2050 | Agro Forte e Sustentável</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1920&auto=format&fit=crop");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+}
+
+.hero-content{
+max-width:900px;
+animation:fadeUp 1.2s ease;
+}
+
+.hero h1{
+font-size:clamp(3rem,8vw,6rem);
+font-weight:800;
+line-height:1;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#4ade80;
+}
+
+.hero p{
+font-size:1.2rem;
+opacity:.9;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+background:#16a34a;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:3rem;
+text-align:center;
+margin-bottom:50px;
+font-weight:700;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text p{
+font-size:1.1rem;
+line-height:1.9;
+color:#d1d5db;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.card{
+background:#1e293b;
+padding:35px;
+border-radius:20px;
+transition:.4s;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#22c55e;
+}
+
+.card h3{
+font-size:1.5rem;
+margin-bottom:15px;
+color:#4ade80;
+}
+
+.card p{
+color:#d1d5db;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.stat{
+background:#16a34a;
+padding:40px;
+border-radius:20px;
+}
+
+.stat h2{
+font-size:3rem;
+}
+
+.timeline{
+position:relative;
+max-width:900px;
+margin:auto;
+}
+
+.timeline::after{
+content:'';
+position:absolute;
+width:4px;
+background:#22c55e;
+top:0;
+bottom:0;
+left:50%;
+margin-left:-2px;
+}
+
+.item{
+padding:20px 40px;
+position:relative;
+width:50%;
+}
+
+.item:nth-child(odd){
+left:0;
+}
+
+.item:nth-child(even){
+left:50%;
+}
+
+.content{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+}
+
+footer{
+background:#020617;
+padding:40px;
+text-align:center;
+color:#94a3b8;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:900px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.timeline::after{
+left:20px;
+}
+
+.item{
+width:100%;
+left:0 !important;
+padding-left:60px;
+padding-right:10px;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.section-title{
+font-size:2rem;
+}
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>VISÃO <span>2050</span></h1>
+
+<p>
+Como será o agro forte, tecnológico e sustentável
+que alimentará o Brasil e o mundo nas próximas décadas.
+</p>
+
+<a href="#sobre" class="btn">Explorar</a>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2 class="section-title">O Futuro do Agro Brasileiro</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1200&auto=format&fit=crop">
+
+<div class="about-text">
+
+<p>
+Em 2050 o Brasil será referência mundial em produção sustentável.
+A tecnologia permitirá produzir mais alimentos usando menos água,
+menos energia e preservando áreas naturais.
+</p>
+
+<br>
+
+<p>
+Drones, inteligência artificial, robótica agrícola e energia limpa
+estarão presentes em praticamente todas as propriedades rurais.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Tecnologias do Campo 2050</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤖 Inteligência Artificial</h3>
+<p>Análise automática de safras, previsão climática e controle de pragas em tempo real.</p>
+</div>
+
+<div class="card">
+<h3>🚜 Máquinas Autônomas</h3>
+<p>Tratores e colheitadeiras trabalhando com precisão e menor desperdício.</p>
+</div>
+
+<div class="card">
+<h3>🛰️ Monitoramento por Satélite</h3>
+<p>Mapeamento completo das lavouras para decisões mais rápidas e eficientes.</p>
+</div>
+
+<div class="card">
+<h3>☀️ Energia Renovável</h3>
+<p>Uso massivo de energia solar, biogás e outras fontes limpas.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Metas para 2050</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>100%</h2>
+<p>Monitoramento Digital</p>
+</div>
+
+<div class="stat">
+<h2>50%</h2>
+<p>Menos Consumo de Água</p>
+</div>
+
+<div class="stat">
+<h2>+70%</h2>
+<p>Aumento de Produção</p>
+</div>
+
+<div class="stat">
+<h2>0</h2>
+<p>Desmatamento Ilegal</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Linha do Tempo</h2>
+
+<div class="timeline">
+
+<div class="item">
+<div class="content">
+<h3>2025</h3>
+<p>Expansão da agricultura digital.</p>
+</div>
+</div>
+
+<div class="item">
+<div class="content">
+<h3>2030</h3>
+<p>Popularização dos drones e sensores inteligentes.</p>
+</div>
+</div>
+
+<div class="item">
+<div class="content">
+<h3>2040</h3>
+<p>Automação da maior parte das operações agrícolas.</p>
+</div>
+</div>
+
+<div class="item">
+<div class="content">
+<h3>2050</h3>
+<p>Brasil líder global em agro sustentável e tecnologia agrícola.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Visão 2050</h3>
+
+<p>
+Agro Forte • Sustentável • Tecnológico • Brasileiro
+</p>
+
+</footer>
+
+</body>
+</html>
